@@ -1,0 +1,117 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* FUNDO SALA ESCURA */
+body {
+    font-family: 'Courier New', monospace;
+    background: #0c0c0c;
+    background-image: url("https://www.transparenttextures.com/patterns/dark-leather.png");
+    color: #e6d3a3;
+    min-height: 100vh;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* TÍTULO ESTILO ARQUIVO CONFIDENCIAL */
+h1 {
+    font-size: 42px;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    margin-bottom: 40px;
+    color: #d4af37;
+    text-shadow: 0 0 15px rgba(212,175,55,0.5);
+    border: 2px solid #d4af37;
+    padding: 10px 30px;
+}
+
+/* FORMULÁRIO COMO FICHA DE CASO */
+form {
+    background: #1a1a1a;
+    border: 1px solid #444;
+    padding: 25px;
+    box-shadow: 0 0 40px rgba(0,0,0,0.8);
+    display: flex;
+    gap: 15px;
+    margin-bottom: 40px;
+}
+
+/* INPUT */
+input {
+    background: #111;
+    border: 1px solid #555;
+    padding: 12px;
+    color: #e6d3a3;
+    font-size: 16px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #d4af37;
+    box-shadow: 0 0 12px rgba(212,175,55,0.5);
+}
+
+/* BOTÃO */
+button {
+    background: #d4af37;
+    border: none;
+    padding: 12px 20px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #f0c94d;
+    transform: scale(1.05);
+}
+
+/* LINHA DIVISÓRIA */
+hr {
+    width: 80%;
+    border: 1px dashed #333;
+    margin: 30px 0;
+}
+
+/* RELATÓRIO */
+p {
+    background: #141414;
+    border-left: 6px solid #d4af37;
+    padding: 20px 30px;
+    font-size: 20px;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+}
+
+/* FOTO DO SUSPEITO */
+.imagem_de_gato {
+    width: 320px;
+    border: 8px solid #111;
+    box-shadow:
+        0 0 0 3px #d4af37,
+        0 0 40px rgba(0,0,0,0.9);
+    filter: grayscale(100%) contrast(120%);
+    transition: 0.5s;
+}
+
+/* REVELAÇÃO (ao passar mouse) */
+.imagem_de_gato:hover {
+    filter: grayscale(0%);
+    transform: rotate(-2deg) scale(1.05);
+}
+
+/* TEXTO COM EFEITO DIGITAÇÃO */
+p::after {
+    content: " ▌";
+    animation: blink 1s infinite;
+}
+
+@keyframes blink {
+    0%, 50%, 100% { opacity: 1; }
+    25%, 75% { opacity: 0; }
+}

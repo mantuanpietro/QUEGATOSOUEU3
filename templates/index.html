@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/static/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="icon" href="https://png.pngtree.com/png-clipart/20240905/original/pngtree-cartoon-cat-with-question-mark-and-thought-bubble-in-comic-book-png-image_15936589.png">
+    <title>QUE GATO SOU EU?</title>
+</head>
+<body>
+    <h1>QUE GATO SOU EU?</h1>
+    <form action="/gato" method="post">
+        <input type="text" name="nome" placeholder="Nome, apelido...">
+        <button type="submit">Descobrir GATO</button>
+    </form>
+    <hr>
+    <p>Olá {{ Nome }}, voçê é este gato!</p>
+    {% if url_imagem %}
+        <img src="{{url_imagem}}" class="imagem_de_gato"/>
+    {% else %}
+        <img src="/static/imagem_de_gato.jpg" alt="imagem_de_gato">
+    {% endif %}
+</body>
+</html>
